@@ -1,0 +1,7 @@
+wwwroot\imagenes\fondo.jpg
+wwwroot\imagenes\logo_Francisco.png
+wwwroot\imagenes\proyectos\web_rapi.png
+wwwroot\imagenes\proyectos\web_robalino.png
+wwwroot\js\main.js
+wwwroot\css\style.css
+wwwroot\index.html

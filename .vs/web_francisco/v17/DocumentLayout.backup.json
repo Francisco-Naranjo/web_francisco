@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO CORE I5\\source\\repos\\web_francisco\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{853173D9-4A91-419D-9369-AD4C92C6ED86}|web_francisco\\web_francisco.csproj|c:\\users\\lenovo core i5\\source\\repos\\web_francisco\\web_francisco\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{853173D9-4A91-419D-9369-AD4C92C6ED86}|web_francisco\\web_francisco.csproj|solutionrelative:web_francisco\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{853173D9-4A91-419D-9369-AD4C92C6ED86}|web_francisco\\web_francisco.csproj|c:\\users\\lenovo core i5\\source\\repos\\web_francisco\\web_francisco\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{853173D9-4A91-419D-9369-AD4C92C6ED86}|web_francisco\\web_francisco.csproj|solutionrelative:web_francisco\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{853173D9-4A91-419D-9369-AD4C92C6ED86}|web_francisco\\web_francisco.csproj|c:\\users\\lenovo core i5\\source\\repos\\web_francisco\\web_francisco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{853173D9-4A91-419D-9369-AD4C92C6ED86}|web_francisco\\web_francisco.csproj|solutionrelative:web_francisco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{853173D9-4A91-419D-9369-AD4C92C6ED86}|web_francisco\\web_francisco.csproj|c:\\users\\lenovo core i5\\source\\repos\\web_francisco\\web_francisco\\wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{853173D9-4A91-419D-9369-AD4C92C6ED86}|web_francisco\\web_francisco.csproj|solutionrelative:web_francisco\\wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO CORE I5\\source\\repos\\web_francisco\\web_francisco\\Program.cs",
+              "RelativeDocumentMoniker": "web_francisco\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO CORE I5\\source\\repos\\web_francisco\\web_francisco\\Program.cs",
+              "RelativeToolTip": "web_francisco\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T00:05:55.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.js",
+              "DocumentMoniker": "C:\\Users\\LENOVO CORE I5\\source\\repos\\web_francisco\\web_francisco\\wwwroot\\js\\main.js",
+              "RelativeDocumentMoniker": "web_francisco\\wwwroot\\js\\main.js",
+              "ToolTip": "C:\\Users\\LENOVO CORE I5\\source\\repos\\web_francisco\\web_francisco\\wwwroot\\js\\main.js",
+              "RelativeToolTip": "web_francisco\\wwwroot\\js\\main.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-04T00:01:33.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\LENOVO CORE I5\\source\\repos\\web_francisco\\web_francisco\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "web_francisco\\wwwroot\\css\\style.css",
+              "ToolTip": "C:\\Users\\LENOVO CORE I5\\source\\repos\\web_francisco\\web_francisco\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "web_francisco\\wwwroot\\css\\style.css",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-04T00:00:44.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\LENOVO CORE I5\\source\\repos\\web_francisco\\web_francisco\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "web_francisco\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\LENOVO CORE I5\\source\\repos\\web_francisco\\web_francisco\\wwwroot\\index.html*",
+              "RelativeToolTip": "web_francisco\\wwwroot\\index.html*",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-03T23:59:57.094Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

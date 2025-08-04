@@ -1,0 +1,4 @@
+# Ignorar carpetas y archivos de Visual Studio
+.vs/
+bin/
+obj/
